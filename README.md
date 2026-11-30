@@ -1,37 +1,33 @@
-# 森林助手
+# 森林工具包 · 在线更新仓库
 
-#### 介绍
-用于发布最新的森林助手安装包和附属的一些依赖包
+本仓库是「森林工具包」（Office / Excel VSTO 插件系列）的**在线更新源**，不包含源码。
 
-#### 软件架构
-软件架构说明
+## 目录结构
 
+```
+update/
+├── manifest.json            ← 更新清单（客户端每次检查更新时拉取）
+└── 森林工具包_<版本>.exe      ← CardSetup 打包的单文件安装包（安装器 + 内置载荷）
+```
 
-#### 安装教程
+## 更新流程
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+1. 客户端（插件 / 森林助手）下载 `update/manifest.json`
+2. 比对 `version` 与本机版本，有新版则提示
+3. 按 `files[].urls.gitee` 下载安装包（SHA-256 校验 + RSA 验签通过后安装）
+4. 检测到 Office 全部关闭后静默安装，完成后自动重开
 
-#### 使用说明
+## 清单字段说明
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+| 字段 | 说明 |
+|---|---|
+| `version` / `tag` | 最新版本号 / 标签 |
+| `notes` | 本期更新说明 |
+| `files[]` | 安装包：文件名、SHA-256、字节数、下载直链 |
+| `history[]` | 往期版本摘要（供客户端「更新日志」展示） |
+| `signature` | RSA-SHA256 签名（覆盖 version+tag+文件指纹，防篡改） |
 
-#### 参与贡献
+## 相关仓库
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+- GitHub 镜像：https://github.com/SuenKV/forest-tools
+- 作者公众号：你好森林（反馈与使用说明）
