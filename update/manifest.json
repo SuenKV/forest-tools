@@ -1,21 +1,22 @@
 {
-  "version": "1.0.1",
-  "tag": "v1.0.1",
-  "publishedAt": "2026-11-30T13:53:18Z",
-  "notes": "更新体系重整：更新日志支持查看并下载历史版本；下载通道加固（Gitee API + Release 附件直链）；统一许可声明",
+  "version": "1.0.2",
+  "tag": "v1.0.2",
+  "publishedAt": "2026-11-30T14:11:08Z",
+  "notes": "森林助手更新日志支持查看并下载历史版本；森林助手版本号与工具包统一（单源：应用信息.json）；统一免费·非商业许可声明",
   "files": [
     {
-      "name": "森林工具包_1.0.1.exe",
-      "sha256": "2d575b10d121e3384beaeed32e33bac137ed5a586b3c9574e7310cce6f43892f",
+      "name": "森林工具包_1.0.2.exe",
+      "sha256": "583f911f049803238aa824d3157bb5af306aa348344906ca0ab00b5466c1a5ad",
       "size": 10154721,
       "urls": {
-        "gitee": "https://gitee.com/suenty/forest-tools/releases/download/v1.0.1/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%851.0.1.exe",
-        "github": "https://raw.githubusercontent.com/SuenKV/forest-tools/master/update/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%85_1.0.1.exe"
+        "gitee": "https://gitee.com/suenty/forest-tools/releases/download/v1.0.2/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%851.0.2.exe",
+        "github": "https://raw.githubusercontent.com/SuenKV/forest-tools/master/update/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%85_1.0.2.exe"
       }
     }
   ],
   "history": [
+    { "version": "1.0.1", "date": "2026-11-30", "notes": "更新体系重整：更新日志支持查看并下载历史版本；下载通道加固（Gitee API + Release 附件直链）；统一许可声明", "url": "https://gitee.com/suenty/forest-tools/releases/download/v1.0.1/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%851.0.1.exe" },
     { "version": "1.0.0", "date": "2026-11-30", "notes": "初始发布版本：三插件一体化安装（证券联想、巨潮查询、贴图/修复工具、森林助手）", "url": "https://gitee.com/suenty/forest-tools/releases/download/v1.0.0/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%851.0.0.exe" }
   ],
-  "signature": "2Pcf8ZhmcosVDryhMpRQdVBhOSDUkjjKiwyijE6FPkkf5z5GHPPYZeEjtbVdV_KWKFP1diGX0foJgcXYxC7w4N-WFhpYuAoghm7Voq9aa-BezhLS66mFgDCBBvWfB-wnrIiYmoM5VWnFWTOEXtsXJtbfWEhPqSPZiuz3AXt0WxnYB8hmnAzoirem-d6vbzkLD4_76WzJu4qYMFctX-da7lAySXmzt5ixFQcU8Nl-s1thyUZxi_28vkWxqUbT9VkxwtLmHEOaNcxZFBsCXpB9fscCl7ARASsBa1eIWfqU5NSZ0q6Lu5xJSO8-7keCajhqbW9Ys-nxUHV7dV3J1aHjeQ"
+  "signature": "EQ4tH-lFGH1EbItICmRCM4B58zvPTtSP_xOF6h5bvR26LI_kAZqS4emPU4f4WLnSlisZ5vRChsEBablyeDMP2EM6nKUF13IJYrmGygmUKZJTDYtgwDnnRKxWd-Wq0Yvi5zYMMy10qt8ghE5FcYV-p_0YDGFLjZEG8_92qBexGzrxh2hP1bNr-elj11gLvVQfibgZnEJRserCe3_WlMj8VGl9O8VUcLsZoSJnlrlG9UbrekW-RBRAZfrbk03mVG1pogAMrgufZvIyp2C0vhzNaAJ_C7J25A5lr4PnfhhTvSXkWVvi0fA1eaCO9ac7fOOYp0DlNkxkFATcO1o-1bg_pg"
 }
