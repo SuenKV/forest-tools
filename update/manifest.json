@@ -1,17 +1,21 @@
 {
-  "version": "1.0.2",
-  "tag": "v1.0.2",
-  "notes": "修复巨潮TLS与多公司表头累积；新增证券联想",
+  "version": "1.0.3",
+  "tag": "v1.0.3",
+  "publishedAt": "2026-11-30T12:23:00Z",
+  "notes": "新增：证券代码/名称联想输入，森林助手更新日志（往期摘要）；修复：巨潮查询TLS安全通道、多公司表头累积问题",
   "files": [
     {
-      "name": "森林工具包_1.0.2.exe",
-      "sha256": "68463726b149ad60643b4565440a42790d2995eb046e3c8c124b9dd751563496",
-      "size": 10084727,
+      "name": "森林工具包_1.0.3.exe",
+      "sha256": "9af4252f9cf8865549282f756d85feefce14c0b6de0c2a77526e9a22cc56e700",
+      "size": 10154719,
       "urls": {
-        "gitee": "https://gitee.com/yousen/forest-tools/raw/master/update/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%85_1.0.2.exe",
-        "github": "https://raw.githubusercontent.com/yousen/forest-tools/master/update/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%85_1.0.2.exe"
+        "gitee": "https://gitee.com/suenty/forest-tools/raw/master/update/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%85_1.0.3.exe",
+        "github": "https://raw.githubusercontent.com/SuenKV/forest-tools/master/update/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%85_1.0.3.exe"
       }
     }
   ],
-  "signature": "SXuXb__LxxWmzjxG2axSkTZa2oxAVp34xNIUqMhR2IpYPc0YR4Hx5vAjw7tcjEMR62BX-QCBVjbzGlDZBVYUjBOG0_fu4EMnIY6WWr2FaiEum831tEOx1vadkpTlA9eD8158VxQXk7zqjObcXzDEJ3evc8wD-DIc2DijNQR7ICg0frmhUa4EkuGzm3KCvZDfpMPTnZq4kMMQnXcXJ9MZ4lPXXgmRmebLU9aISvqz3EO4kgIYOI8OK2IAAhhRsu_QEd1tmNLWrMOODRRdQnvYGTgu9pzBre1IlzNI6uYlJ-qp9RalmyO8czXQoNUt68nCotgqnOT7iu5eapkCBdTSrA"
+  "history": [
+    { "version": "1.0.2", "date": "", "notes": "修复巨潮TLS与多公司表头累积；新增证券联想" }
+  ],
+  "signature": "EOmWz-7A_2ixuw0lUDXPghg1FCpE1yqLutleMFeBg1ofMx4Orjjsa9eae2_yZxMHX4Cb582IywRlyj7KVuFRLv6GLc_bTZTbMsRMbBGJgz2MsTMi7nN6LIDSPqcvE1CHQg2nYVNf_T6TE_s7NpqGgSKt4WN3q2GUbBR6t-nN-NRz6YrTPq-Twemfc0z0jWjBAD-S-ePuEvUjyRqxzkYs3lKfR0x2a-B1EiH0HgckqqnOiswen0Q8iduTx2fWpmZAa8f6RngUhM1kF4R3cIc6lV-DyqiNDdmdSxL_T5VeFjq3jXaX0qNKGjI-uJ-3r7jsRPPdO6hBnzA_eide_Ln3Gw"
 }
