@@ -1,23 +1,24 @@
 {
-  "version": "1.0.3",
-  "tag": "v1.0.3",
-  "publishedAt": "2026-11-30T18:05:51Z",
-  "notes": "修复窗口 UI 显示问题：序时账处理、自定义右键菜单、身份证生成/公式预览、Word 预制查找替换、各类输入窗等改为自适应布局，高分屏与系统缩放下不再出现控件重叠或截断",
+  "version": "1.0.4",
+  "tag": "v1.0.4",
+  "publishedAt": "2026-12-01T16:32:52Z",
+  "notes": "【功能语义说明】\n1、数据处理（数据公式→数据处理组）：所有功能都是对数值处理，直接改写单元格数据，公式也会被处理为数值（「加百分号」等少数功能会跳过公式格不动）\n2、格式处理（数据公式→格式与合并组）：只针对格式进行处理，不会改动原本数据；新增的「常规格式 / 文本格式（保公式）」会在公式完整保留的前提下把格式真正应用到位\n3、公式处理（数据公式→公式组）：只针对公式进行处理，不会更改数值——公式始终保持为公式，不会被清除为值\n\n【本次更新】\n● 文件处理选项卡新增「文件处理 / 工作表处理」模式切换，选择自动记忆、重启保持\n● 新增「常规格式」「文本格式」保公式按钮：整个选区真正应用格式（等效逐格双击触发），公式保留；修复单选单元格时误作用整表、科学计数数字文本化产生科学计数文本的问题\n● 批量插图改为文件多选窗口，从活动单元格向下逐行插入\n● 修复统一运算、数值/公式舍入、百分比格式等静默失效与误清相邻数据的问题；仅处理有数据的单元格，成功不再弹窗、改为状态栏提示\n● 批量创建工作表分隔符放宽（逗号 / 顿号 / 分号 / Tab / 换行）；新增「读取单元格建表」\n● 移除「关于」按钮",
   "files": [
     {
-      "name": "森林工具包_1.0.3.exe",
-      "sha256": "858db51641da056115df2b512a385eb4bee2a94620b178e0d3df17ab6fa7a70e",
-      "size": 10158760,
+      "name": "森林工具包_1.0.4.exe",
+      "sha256": "db907ded46a250aba764a8eec525f03121bcfb70833c9fc05836eb21dd02601b",
+      "size": 10164695,
       "urls": {
-        "gitee": "https://gitee.com/suenty/forest-tools/releases/download/v1.0.3/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%851.0.3.exe",
-        "github": "https://raw.githubusercontent.com/SuenKV/forest-tools/master/update/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%85_1.0.3.exe"
+        "gitee": "https://gitee.com/suenty/forest-tools/releases/download/v1.0.4/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%851.0.4.exe",
+        "github": "https://raw.githubusercontent.com/SuenKV/forest-tools/master/update/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%85_1.0.4.exe"
       }
     }
   ],
   "history": [
+    { "version": "1.0.3", "date": "2026-12-01", "notes": "修复窗口 UI 显示问题：序时账处理、自定义右键菜单、身份证生成/公式预览、Word 预制查找替换、各类输入窗等改为自适应布局，高分屏与系统缩放下不再出现控件重叠或截断", "url": "https://gitee.com/suenty/forest-tools/releases/download/v1.0.3/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%851.0.3.exe" },
     { "version": "1.0.2", "date": "2026-11-30", "notes": "森林助手更新日志支持查看并下载历史版本；森林助手版本号与工具包统一（单源：应用信息.json）；统一免费·非商业许可声明", "url": "https://gitee.com/suenty/forest-tools/releases/download/v1.0.2/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%851.0.2.exe" },
     { "version": "1.0.1", "date": "2026-11-30", "notes": "更新体系重整：更新日志支持查看并下载历史版本；下载通道加固（Gitee API + Release 附件直链）；统一许可声明", "url": "https://gitee.com/suenty/forest-tools/releases/download/v1.0.1/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%851.0.1.exe" },
     { "version": "1.0.0", "date": "2026-11-30", "notes": "初始发布版本：三插件一体化安装（证券联想、巨潮查询、贴图/修复工具、森林助手）", "url": "https://gitee.com/suenty/forest-tools/releases/download/v1.0.0/%E6%A3%AE%E6%9E%97%E5%B7%A5%E5%85%B7%E5%8C%851.0.0.exe" }
   ],
-  "signature": "DUUDQGsaj-yuEml3vPQPSxegJfwU18saGsqCXfxfAPXK8gKuZ8oH5e5j1mIn7C4ei54VNBJTAAGC6YjB9hUVBFcrXwsLesTjLd6-17t-Nkx1DcosOu6s6b-0yarS8ZFMizI0ycFqYjfbCTbjectERTkPkN7j4gY9S7ZUKxUmnXssAEHm1r6ziQVvHpsQ2zzy1XQghUJqeio0csxlJKZQVI4AU0w6KJQ5eq6UxYZcVF1ShB8eCOx_4vv6Megf2oGZ_yi_M4PdC_5Z89sxGLO3Ixspe6PTYr1VMs4McX5wTp34TlKbRcHRJdmif2KN__ZuIt8W-5sTaxN6i57tX9C5AQ"
+  "signature": "WCDp9uaZQ9DYIN-gc_VNHTJSdgjenhJMx3eY8SoU-JqdpV8Ys9RyYoN5o0p_FhnAzdPSyG0bqJxKbYoOyPKJLv1NlUFL4CHJtmgtKWcVjMl5cGmSvbIUrRQ4HRKnuCcNIToDXei0paVUB-Y57-iEBlNUnIdve3rvl6mim-JQf_r-_qxVO1_Y7-BG6qG12zU_0YFNYhRBIAqgfSfoNDcz0MG8x0YbQBePusHpdsnDs2Vn8XGIbWeeEni2lCxN8Kt9u__9D2d48dy527kDYT2EfVFAk7j4D9ABDoFhUrCykKNXqsLYxLxbMr_dHneQ-LRwMOjjSj-MoeffM3Dw0nsyvw"
 }
